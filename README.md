@@ -3,3 +3,4 @@ Event Management and Registration Portal using GitHub Visibility public Add READ
 EVENT MANAGEMENT PORTAL
 
 Version: Event Management Branch
+Version: Main Branch
