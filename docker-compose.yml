@@ -1,0 +1,14 @@
+services:
+  portal:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      # Set a strong secret before deploying: export JWT_SECRET=$(openssl rand -hex 32)
+      JWT_SECRET: ${JWT_SECRET:?Set JWT_SECRET before starting}
+    volumes:
+      - portal-data:/data
+    restart: unless-stopped
+
+volumes:
+  portal-data:
